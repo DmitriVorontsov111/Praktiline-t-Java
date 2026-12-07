@@ -32,8 +32,12 @@ public class Harjutus9 {
         RallyCar blueCar = new RallyCar("Blue Coupe");
         RallyCar redCar = new RallyCar("Red Hatchback");
         Checkpoint checkpoint = new Checkpoint(2);
+        Checkpoint secondCheckpoint = new Checkpoint(3);
 
         checkpoint.pass(blueCar);
+        secondCheckpoint.pass(blueCar);
+        checkpoint.pass(redCar);
+
         blueCar.showScore();
         redCar.showScore();
     }

@@ -22,14 +22,22 @@ public class Harjutus10 {
         int getCoins() {
             return coins;
         }
+
+        int refund() {
+            int refundedCoins = coins;
+            coins = 0;
+            return refundedCoins;
+        }
     }
 
     public static void main(String[] args) {
         ParkingMeter meter = new ParkingMeter();
         meter.insertCoin(1);
         System.out.println("Parking ticket issued? " + meter.buyParkingTicket());
-        meter.insertCoin(1);
+        meter.insertCoin(3);
         System.out.println("Parking ticket issued? " + meter.buyParkingTicket());
         System.out.println("Coins left: " + meter.getCoins());
+        System.out.println("Refunded coins: " + meter.refund());
+        System.out.println("Coins after refund: " + meter.getCoins());
     }
 }

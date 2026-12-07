@@ -9,10 +9,16 @@ public class Harjutus14 {
         void signal();
     }
 
-    static class CityCar implements Drivable {
+    static class CityCar implements Drivable, Signalable {
         @Override
         public void drive() {
             System.out.println("The city car drives around the block.");
+            System.out.println("The city car parks in reverse.");
+        }
+
+        @Override
+        public void signal() {
+            System.out.println("The city car flashes its headlights.");
         }
     }
 
@@ -44,7 +50,9 @@ public class Harjutus14 {
         input.close();
 
         if (choice == 1) {
-            testDrive( new CityCar());
+            CityCar cityCar = new CityCar();
+            testDrive(cityCar);
+            cityCar.signal();
         } else if (choice == 2) {
             ElectricCar electricCar = new ElectricCar();
             testDrive(electricCar);

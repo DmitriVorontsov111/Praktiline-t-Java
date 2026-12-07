@@ -19,10 +19,16 @@ public class Harjutus8 {
     public static void main(String[] args) {
         Car blueCar = new Car("Blue Coupe");
         Car redCar = new Car("Red Hatchback");
+
         blueCar.completeLap();
         blueCar.completeLap();
         redCar.completeLap();
+        redCar.completeLap();
+
         blueCar.showLaps();
         redCar.showLaps();
+
+        Car thirdCar = new Car("Green Sports Car");
+        thirdCar.showLaps();
     }
 }

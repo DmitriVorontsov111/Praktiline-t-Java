@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Harjutus7 {
     public static void main(String[] args) {
-        String[] parts = {"a spark plug", "a spare mirror", "a headlight bulb"};
+        String[] parts = {"a spark plug", "a spare mirror", "a headlight bulb", "a tire"};
         Scanner input = new Scanner(System.in);
 
         System.out.println("Choose a parts box from 1 to " + parts.length + ":");
@@ -20,6 +20,7 @@ public class Harjutus7 {
         }
 
         System.out.println("You found " + parts[boxNumber - 1] + "!");
-    
+        int closedBoxes = parts.length - 1;
+        System.out.println("Closed boxes: " + closedBoxes);
     }
 }
